@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>80 Talik Blok Control Room</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">80 TALIK BLOK</p>
+          <h1>Smart-kontraktni yangi uslubdagi boshqaruv markazi</h1>
+          <p class="hero-text">
+            Endi panel oddiy forma emas. Bu yerda ulanish, funksiyani chaqirish va
+            tranzaksiyani yuborish jarayoni aniq bloklarga ajratilgan.
+          </p>
+
+          <div class="hero-metrics">
+            <article class="metric-card">
+              <span class="metric-label">RPC</span>
+              <strong>Hardhat 31337</strong>
+            </article>
+            <article class="metric-card">
+              <span class="metric-label">Holat</span>
+              <span id="networkBadge" class="badge">Ulanmagan</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="quick-guide">
+          <p class="guide-title">Qisqa yo'riqnoma</p>
+          <ul>
+            <li>Avval `Localhost` yoki `MetaMask` bilan ulang.</li>
+            <li>Keyin kontrakt address kiriting.</li>
+            <li>`View` bilan o'qish, `Send` bilan yozish bajaring.</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="workspace-grid">
+        <section class="control-card action-card">
+          <div class="section-heading">
+            <p class="section-kicker">01</p>
+            <h2>Ulanish markazi</h2>
+          </div>
+
+          <div class="action-stack">
+            <button id="connectLocalhostButton" type="button">Localhost account ulash</button>
+            <button id="connectButton" type="button">MetaMask ulash</button>
+            <button id="readButton" type="button" disabled>View funksiyani chaqirish</button>
+            <button id="sendButton" type="button" disabled>Tranzaksiya yuborish</button>
+          </div>
+        </section>
+
+        <section class="control-card form-card">
+          <div class="section-heading">
+            <p class="section-kicker">02</p>
+            <h2>Kontrakt sozlamalari</h2>
+          </div>
+
+          <div class="settings-grid">
+            <label class="field">
+              <span>Kontrakt adresi</span>
+              <input id="contractAddressInput" type="text" autocomplete="off" />
+            </label>
+            <label class="field">
+              <span>View funksiya</span>
+              <input id="viewFunctionInput" type="text" value="getValue" autocomplete="off" />
+            </label>
+            <label class="field">
+              <span>Send funksiya</span>
+              <input id="sendFunctionInput" type="text" value="setValue" autocomplete="off" />
+            </label>
+            <label class="field">
+              <span>Send qiymati</span>
+              <input id="sendValueInput" type="text" value="42" autocomplete="off" />
+            </label>
+            <label class="field">
+              <span>Gas limit</span>
+              <input id="gasLimitInput" type="number" value="100000" min="21000" step="1000" />
+            </label>
+            <label class="field">
+              <span>Gas price, Gwei</span>
+              <input id="gasPriceInput" type="number" value="20" min="1" step="1" />
+            </label>
+          </div>
+        </section>
+
+        <section class="control-card terminal-card">
+          <div class="section-heading">
+            <p class="section-kicker">03</p>
+            <h2>Natija oynasi</h2>
+          </div>
+          <pre id="output" aria-live="polite">Natija shu yerda ko'rinadi.</pre>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
